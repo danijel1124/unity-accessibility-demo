@@ -11,5 +11,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/AccessibilityDemo/Scenes/UitkA11yTest.unity
     guid: f309982cbac382140b3e52e14a169d10
+  - enabled: 1
+    path: Assets/AccessibilityDemo/Scenes/UapTest.unity
+    guid: eb1e0c3af5ae2c943897bfa2e11ecfb8
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
