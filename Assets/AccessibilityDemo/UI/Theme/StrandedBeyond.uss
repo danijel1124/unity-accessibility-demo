@@ -1,0 +1,135 @@
+/* Stranded Beyond base theme: dark space blue, rounded panels, one accent colour, large text,
+   and a strong focus outline so the keyboard position is always visible. */
+
+:root {
+    --sb-background: rgb(8, 12, 28);
+    --sb-panel: rgba(22, 32, 62, 0.92);
+    --sb-panel-border: rgb(60, 90, 150);
+    --sb-text: rgb(225, 232, 245);
+    --sb-text-dim: rgb(150, 165, 195);
+    --sb-accent: rgb(90, 200, 255);
+    --sb-focus: rgb(255, 210, 90);
+    --sb-good: rgb(110, 210, 140);
+    --sb-warn: rgb(240, 180, 70);
+    --sb-danger: rgb(235, 90, 90);
+}
+
+/* High contrast (settings): set on a screen's root, inherited by everything inside. */
+.sb-high-contrast {
+    --sb-background: rgb(0, 0, 0);
+    --sb-panel: rgb(0, 0, 0);
+    --sb-panel-border: rgb(255, 255, 255);
+    --sb-text: rgb(255, 255, 255);
+    --sb-text-dim: rgb(255, 255, 255);
+    --sb-accent: rgb(255, 255, 0);
+    --sb-good: rgb(0, 255, 0);
+    --sb-warn: rgb(255, 165, 0);
+    --sb-danger: rgb(255, 0, 0);
+}
+
+.sb-screen {
+    flex-grow: 1;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--sb-background);
+}
+
+.sb-panel {
+    min-width: 420px;
+    padding: 28px 36px;
+    background-color: var(--sb-panel);
+    border-width: 2px;
+    border-color: var(--sb-panel-border);
+    border-radius: 14px;
+}
+
+.sb-title {
+    font-size: 40px;
+    -unity-font-style: bold;
+    color: var(--sb-accent);
+    -unity-text-align: middle-center;
+    margin-bottom: 24px;
+}
+
+.sb-text {
+    font-size: 22px;
+    color: var(--sb-text);
+    white-space: normal;
+    margin-bottom: 12px;
+}
+
+.sb-hint {
+    font-size: 16px;
+    color: var(--sb-text-dim);
+    -unity-text-align: middle-center;
+    margin-top: 20px;
+}
+
+.sb-button {
+    font-size: 26px;
+    color: var(--sb-text);
+    background-color: rgb(30, 45, 85);
+    border-width: 2px;
+    border-color: rgb(30, 45, 85);
+    border-radius: 10px;
+    padding: 10px 24px;
+    margin: 6px 0;
+    -unity-text-align: middle-center;
+    transition-duration: 0.12s;
+}
+
+.sb-button:hover {
+    background-color: rgb(40, 60, 110);
+}
+
+.sb-button:focus {
+    background-color: rgb(45, 75, 135);
+    border-color: var(--sb-focus);
+    color: rgb(255, 255, 255);
+    scale: 1.04 1.04;
+}
+
+/* Crew selection cards; selected members get a green frame. */
+.sb-card {
+    width: 190px;
+    height: 110px;
+    margin: 6px;
+    font-size: 20px;
+    white-space: normal;
+}
+
+.sb-selected {
+    border-color: var(--sb-good);
+}
+
+/* Long text rows (logbook lines, crew lines, choices): smaller, left aligned, wrapping. */
+.sb-log-line {
+    font-size: 19px;
+    -unity-text-align: middle-left;
+    white-space: normal;
+    margin: 2px 0;
+    padding: 6px 14px;
+}
+
+.sb-field {
+    font-size: 22px;
+    color: var(--sb-text);
+    margin: 8px 0;
+    padding: 4px 6px;
+    border-width: 2px;
+    border-color: rgba(0, 0, 0, 0);
+    border-radius: 8px;
+}
+
+.sb-field.a11y-focused {
+    border-color: var(--sb-focus);
+}
+
+.sb-field .unity-base-field__label {
+    color: var(--sb-text);
+    min-width: 220px;
+}
+
+.sb-good { color: var(--sb-good); }
+.sb-warn { color: var(--sb-warn); }
+.sb-danger { color: var(--sb-danger); }

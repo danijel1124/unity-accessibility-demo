@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+    <ui:VisualElement class="sb-screen">
+        <ui:VisualElement name="main-menu" class="sb-panel">
+            <ui:Label text="Stranded Beyond, UI-Toolkit-Test" class="sb-title a11y-header" />
+            <ui:Button text="Neues Spiel" name="new-game" class="sb-button" />
+            <ui:Button text="Einstellungen" name="settings" class="sb-button" />
+            <ui:Button text="Beenden" name="quit" class="sb-button" />
+            <ui:Label text="Pfeiltasten oder Tab wählen, Enter bestätigt" class="sb-hint" />
+        </ui:VisualElement>
+        <ui:VisualElement name="new-game-screen" class="sb-panel" style="display: none;">
+            <ui:Label text="Neues Spiel" class="sb-title a11y-header" />
+            <ui:TextField label="Seed" name="seed" class="sb-field" />
+            <ui:SliderInt label="Musik-Lautstärke" name="volume" low-value="0" high-value="100" value="70" class="sb-field" />
+            <ui:Toggle label="Spielhistorie" name="history" value="true" class="sb-field" />
+            <ui:Label name="share-hint" class="sb-text" />
+            <ui:Button text="Zurück" name="back" class="sb-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
